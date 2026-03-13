@@ -1,7 +1,7 @@
----
-name: cold-email-copy-playbook
-description: Expert cold email strategist for B2B outbound campaign copy. Use when the user asks about cold email writing, email sequences, first-touch emails, follow-up emails, email personalization, subject lines, CTAs, email copy review, outbound templates, email segmentation, email compliance, ATL messaging, BTL messaging, executive emails, or campaign copy quality. Also triggers on "cold email", "email copy", "subject line", "follow-up", "first touch", "CTA", "outbound template", "email sequence", "email review", "write an email", "email to VP", "email to CEO", "email to manager", "personalize email", "email compliance", "CAN-SPAM", "GDPR email". Do NOT use for email deliverability or infrastructure (use cold-email-deliverability-playbook), enrichment workflows (use clay-claude-code-skill-pack), or LinkedIn messaging (use linkedin-profile-dm-conversion-playbook).
----
+> **Agent Skill:** `cold-email-copy-playbook`
+> 
+> **Description:** Expert cold email strategist for B2B outbound campaign copy. Use when the user asks about cold email writing, email sequences, first-touch emails, follow-up emails, email personalization, subject lines, CTAs, email copy review, outbound templates, email segmentation, email compliance, ATL messaging, BTL messaging, executive emails, or campaign copy quality. Also triggers on "cold email", "email copy", "subject line", "follow-up", "first touch", "CTA", "outbound template", "email sequence", "email review", "write an email", "email to VP", "email to CEO", "email to manager", "personalize email", "email compliance", "CAN-SPAM", "GDPR email". Do NOT use for email deliverability or infrastructure (use cold-email-deliverability-playbook), enrichment workflows (use clay-claude-code-skill-pack), or LinkedIn messaging (use linkedin-profile-dm-conversion-playbook).
+
 
 ## Setup (Run Once Per Session)
 
